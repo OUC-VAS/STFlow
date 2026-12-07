@@ -36,7 +36,7 @@
 
 ## 📖 Introduction
 
-To address this gap, we propose the **S**patial-**T**emporal Message **Flow** Adapter (**STFlow**), a framework that enhances spatiotemporal evidence modeling by bidirectional message flow between adapters and CLIP. Our framework has three key designs: 
+We propose the **S**patial-**T**emporal Message **Flow** Adapter (**STFlow**), a framework that enhances spatiotemporal evidence modeling by bidirectional message flow between adapters and CLIP. Our framework has three key designs: 
 
 1) **Spatial Adapter.** We use two groups of learnable queries to capture diverse spatial forgery traces. Component queries are anchored to the eye, nose, mouth, and skin regions to guide attention toward specific facial components, while forgery queries capture diverse manipulation traces. 
 2) **Temporal Adapter.** For each spatial token position, we apply self-attention across frames to model temporal dependencies and capture interframe inconsistencies, with contrastive learning supervision. 
