@@ -1,0 +1,62 @@
+
+mode: test
+
+# dataset
+all_dataset: [FaceForensics++, FF-F2F, FF-DF, FF-FS, FF-NT, DeepFakeDetection, Celeb-DF-v2, DFDCP, DFDC, WDF, FFIW]
+test_dataset: [Celeb-DF-v2_RetinaFace]
+# dataset_json_folder: '/media/skr/7609ed25-c126-41bb-80e4-1f7a75fa9574/VSLab/STFlow/dataset_json/FFIW_RetinaFace'
+dataset_json_folder: '/path/to/dataset_json/Celeb-DF-v2_RetinaFace'
+
+compression: c23
+frame_num: {'train': 8, 'test': 8}
+hop: 4   # Slide the window step size
+resolution: 336
+with_landmark: false
+
+# label settings
+label_dict:
+  # DFD
+  DFD_fake: 1
+  DFD_real: 0
+  # FF++
+  FF-F2F: 1
+  FF-DF: 1
+  FF-FS: 1
+  FF-NT: 1
+  FF-real: 0
+  # CelebDF
+  CelebDFv2_real: 0
+  CelebDFv2_fake: 1
+  # DFDCP
+  DFDCP_Real: 0
+  DFDCP_FakeA: 1
+  DFDCP_FakeB: 1
+  # DFDC
+  DFDC_Fake: 1
+  DFDC_Real: 0
+  # FFIW
+  FFIW_fake: 1
+  FFIW_real: 0
+  # WDF
+  WDF_fake: 1
+  WDF_real: 0
+
+
+
+# data augmentation
+use_data_augmentation: false  # Add this flag to enable/disable data augmentation
+data_aug:
+  flip_prob: 0.5
+  rotate_prob: 0.5
+  rotate_limit: [-10, 10]
+  blur_prob: 0.5
+  blur_limit: [3, 7]
+  brightness_prob: 0.5
+  brightness_limit: [-0.1, 0.1]
+  contrast_limit: [-0.1, 0.1]
+  quality_lower: 40
+  quality_upper: 100
+
+# mean and std for normalization
+mean: [0.48145466, 0.4578275, 0.40821073]
+std: [0.26862954, 0.26130258, 0.27577711]
