@@ -249,14 +249,11 @@ We would like to thank the contributors of [DeepfakeBench](https://github.com/SC
 If you find this code useful, please cite our paper:
 
 ```bibtex
-@misc{shang2026spatiotemporalmessageflowadapter,
-      title={Spatiotemporal Message Flow Adapter for Generalizable Face Forgery Detection}, 
-      author={Kairui Shang and Xiang Wang and Jiaran Zhou and Yuezun Li},
-      year={2026},
-      eprint={2611.35885},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2611.35885}, 
+@article{shang2026spatiotemporal,
+  title={Spatiotemporal Message Flow Adapter for Generalizable Face Forgery Detection},
+  author={Shang, Kairui and Wang, Xiang and Zhou, Jiaran and Li, Yuezun},
+  journal={arXiv preprint arXiv:2611.35885},
+  year={2026}
 }
 ```
 
